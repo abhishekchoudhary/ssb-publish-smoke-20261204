@@ -1,0 +1,16 @@
+# SSB publishing verification
+
+> An SSB site.
+
+Published reading material. HTML contains static reading text; document alternatives identify their limits.
+
+## Reading and discovery
+
+- [SSB reading manifest](https://abhishekchoudhary.github.io/ssb-publish-smoke-20261204/reading.json): Canonical URLs, sections, metadata and media descriptions.
+- [Browse published content](https://abhishekchoudhary.github.io/ssb-publish-smoke-20261204/search/): Static, paginated index.
+- [Gallery](https://abhishekchoudhary.github.io/ssb-publish-smoke-20261204/gallery/): Published media and transcripts.
+- [RSS](https://abhishekchoudhary.github.io/ssb-publish-smoke-20261204/rss.xml): Post summaries.
+
+## Pages and posts
+
+
