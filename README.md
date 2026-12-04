@@ -1,2 +1,3 @@
-# ssb-publish-smoke-20261204
-Disposable SSB publishing verification with synthetic content.
+# SSB site
+
+Edit this site at its /admin/ URL. Source content and the portable browser publishing runtime live on this branch. Generated HTML is on gh-pages. No GitHub Actions build is needed.

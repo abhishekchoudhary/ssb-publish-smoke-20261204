@@ -1,0 +1,10 @@
+{
+  "title": "SSB publishing verification",
+  "description": "An SSB site.",
+  "author": "Site author",
+  "navigation": [],
+  "social": [],
+  "homepage": {
+    "mode": "blog"
+  }
+}
